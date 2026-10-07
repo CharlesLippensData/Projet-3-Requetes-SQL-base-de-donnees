@@ -1,4 +1,4 @@
-# Projet 3 — Requêtez une base de données avec SQL
+# Projet 3 : Requêtez une base de données avec SQL
 
 ![Statut](https://img.shields.io/badge/Statut-Valid%C3%A9-2ea44f)
 ![Charge](https://img.shields.io/badge/Charge-30h-blue)
